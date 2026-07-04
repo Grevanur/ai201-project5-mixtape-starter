@@ -175,3 +175,8 @@ asserts they do **not** appear in `get_friends_listening_now`. I confirmed it **
 the original 24-hour window** and **passes with the 30-minute fix**, so it genuinely would
 have caught the bug before the fix. `test_listening_now_includes_recent_friend` guards the
 other direction (a friend who listened 10 minutes ago still appears).
+
+
+## Git commits Screenshot
+
+<img width="942" height="150" alt="Screenshot 2026-07-04 at 11 30 08 AM" src="https://github.com/user-attachments/assets/0bce1260-6d68-4300-902b-592b1ea46783" />
